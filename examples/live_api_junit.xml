@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites name="openapi-generated-api-suite">
+  <testsuite name="TestGeneratedAPI" tests="50" failures="2" errors="0" skipped="0" time="0.2956">
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_auth_invalid_token" time="0.0092" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_auth_missing" time="0.0068" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_bva_customer_email_above_maxlen" time="0.0063" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_bva_item_sku_above_maxlen" time="0.0059" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_bva_item_sku_below_minlen" time="0.006" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_bva_quantity_above_max" time="0.0057" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_bva_quantity_at_max" time="0.0054" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_bva_quantity_at_min" time="0.0054" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_bva_quantity_below_min" time="0.0053" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_happy_path" time="0.0052" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_invalid_email_customer_email" time="0.0056" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_invalid_enum_currency" time="0.0055" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_mass_assignment" time="0.0057" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_method_not_allowed_delete" time="0.0052" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_missing_currency" time="0.0054" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_missing_customer_email" time="0.0053" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_missing_item_sku" time="0.0054" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_missing_quantity" time="0.0056" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_sqli_item_sku" time="0.0228">
+      <failure type="AssertionError" message="500 not less than 500 : 5xx server error on POST /api/v1/orders: HTTP 500 — {&quot;error&quot;: &quot;Internal Server Error: SQL syntax error near unescaped quote in item_sku&quot;}">Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/unittest/case.py", line 58, in testPartExecutor
+    yield
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/unittest/case.py", line 691, in run
+    self._callTestMethod(testMethod)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/unittest/case.py", line 637, in _callTestMethod
+    result = method()
+  File "/Users/kerimugurdonmez/Projelerim/ProjectforCV/openapi-testgen-cli/examples/generated_fintech_tests.py", line 277, in test_create_order_sqli_item_sku
+    self.assertLess(status, 500, msg=f'5xx server error on POST {path}: HTTP {status} — {body_text[:200]}')
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 500 not less than 500 : 5xx server error on POST /api/v1/orders: HTTP 500 — {"error": "Internal Server Error: SQL syntax error near unescaped quote in item_sku"}
+</failure>
+    </testcase>
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_wrong_type_customer_email" time="0.0058" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_wrong_type_item_sku" time="0.0056" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_order_xss_item_sku" time="0.0056" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_auth_invalid_token" time="0.0054" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_auth_missing" time="0.0052" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_bva_amount_above_max" time="0.0056">
+      <failure type="AssertionError" message="201 not found in [400, 422] : POST /api/v1/transfers returned HTTP 201 (expected [400, 422]): {&quot;transfer_id&quot;: &quot;TRF-5001&quot;, &quot;status&quot;: &quot;queued&quot;, &quot;amount&quot;: 100000.01}">Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/unittest/case.py", line 58, in testPartExecutor
+    yield
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/unittest/case.py", line 691, in run
+    self._callTestMethod(testMethod)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/unittest/case.py", line 637, in _callTestMethod
+    result = method()
+  File "/Users/kerimugurdonmez/Projelerim/ProjectforCV/openapi-testgen-cli/examples/generated_fintech_tests.py", line 520, in test_create_transfer_bva_amount_above_max
+    self.assertIn(status, [400, 422], msg=f'POST {path} returned HTTP {status} (expected [400, 422]): {body_text[:200]}')
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 201 not found in [400, 422] : POST /api/v1/transfers returned HTTP 201 (expected [400, 422]): {"transfer_id": "TRF-5001", "status": "queued", "amount": 100000.01}
+</failure>
+    </testcase>
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_bva_amount_at_max" time="0.0053" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_bva_amount_at_min" time="0.0055" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_bva_amount_below_min" time="0.0054" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_bva_iban_above_maxlen" time="0.0052" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_bva_iban_below_minlen" time="0.0053" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_bva_reference_above_maxlen" time="0.0055" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_bva_reference_below_minlen" time="0.0053" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_happy_path" time="0.0053" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_mass_assignment" time="0.0058" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_method_not_allowed_delete" time="0.0054" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_missing_amount" time="0.0054" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_missing_iban" time="0.0054" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_missing_reference" time="0.0052" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_sqli_iban" time="0.0053" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_wrong_type_amount" time="0.0055" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_wrong_type_iban" time="0.0055" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_create_transfer_xss_iban" time="0.0054" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_get_health_happy_path" time="0.0053" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_get_health_method_not_allowed_delete" time="0.0053" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_get_order_by_id_auth_invalid_token" time="0.0053" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_get_order_by_id_auth_missing" time="0.0053" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_get_order_by_id_happy_path" time="0.0054" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_get_order_by_id_invalid_query_enum_currency" time="0.0054" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_get_order_by_id_method_not_allowed_delete" time="0.0055" />
+    <testcase classname="generated_api_suite_1798710808898.TestGeneratedAPI" name="test_get_order_by_id_sqli_query_currency" time="0.0055" />
+  </testsuite>
+</testsuites>

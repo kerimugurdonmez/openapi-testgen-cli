@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openapi-testgen-cli"
+version = "0.1.0"
+description = "Privacy-first local OpenAPI 3.0 to executable API test generator with deterministic BVA, negative, and security coverage plus PII redaction."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+yaml = ["PyYAML>=6.0"]
+pytest = ["pytest>=8.0", "requests>=2.31"]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+openapi-testgen = "openapi_testgen.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
